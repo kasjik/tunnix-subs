@@ -1,5 +1,5 @@
 {
-  "lastRun": "2026-11-22T07:47:21.085059Z",
+  "lastRun": "2026-11-30T13:52:50.798234Z",
   "links": {
     "https://proxypool.link/clash/proxies?c=CN,HK,TW,JP,US,SG": {
       "repo": "",
@@ -23,6 +23,15 @@
           "tested": 19,
           "working": 16,
           "usable": 16
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 97,
+          "unique": 95,
+          "cdn": 0,
+          "tested": 24,
+          "working": 13,
+          "usable": 51
         }
       ],
       "failStreak": 0
@@ -49,6 +58,15 @@
           "tested": 9,
           "working": 8,
           "usable": 8
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 11,
+          "unique": 11,
+          "cdn": 1,
+          "tested": 10,
+          "working": 9,
+          "usable": 9
         }
       ],
       "failStreak": 0
@@ -75,9 +93,18 @@
           "tested": 13,
           "working": 3,
           "usable": 3
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 20,
+          "unique": 20,
+          "cdn": 6,
+          "tested": 14,
+          "working": 2,
+          "usable": 2
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_bn": {
       "repo": "Pawdroid/Free-servers",
@@ -101,9 +128,18 @@
           "tested": 14,
           "working": 1,
           "usable": 1
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 20,
+          "unique": 20,
+          "cdn": 7,
+          "tested": 13,
+          "working": 2,
+          "usable": 2
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_de": {
       "repo": "Pawdroid/Free-servers",
@@ -127,9 +163,18 @@
           "tested": 10,
           "working": 3,
           "usable": 3
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 20,
+          "unique": 19,
+          "cdn": 5,
+          "tested": 14,
+          "working": 1,
+          "usable": 1
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_en": {
       "repo": "Pawdroid/Free-servers",
@@ -153,9 +198,18 @@
           "tested": 12,
           "working": 1,
           "usable": 1
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 20,
+          "unique": 19,
+          "cdn": 4,
+          "tested": 15,
+          "working": 1,
+          "usable": 1
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_es": {
       "repo": "Pawdroid/Free-servers",
@@ -179,9 +233,18 @@
           "tested": 14,
           "working": 1,
           "usable": 1
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 20,
+          "unique": 19,
+          "cdn": 6,
+          "tested": 13,
+          "working": 5,
+          "usable": 5
         }
       ],
-      "failStreak": 1
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": {
       "repo": "awesome-vpn/awesome-vpn",
@@ -205,6 +268,15 @@
           "tested": 21,
           "working": 18,
           "usable": 18
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 24,
+          "unique": 24,
+          "cdn": 3,
+          "tested": 21,
+          "working": 19,
+          "usable": 19
         }
       ],
       "failStreak": 0
@@ -231,6 +303,15 @@
           "tested": 21,
           "working": 17,
           "usable": 17
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 24,
+          "unique": 24,
+          "cdn": 3,
+          "tested": 21,
+          "working": 19,
+          "usable": 19
         }
       ],
       "failStreak": 0
@@ -257,6 +338,15 @@
           "tested": 24,
           "working": 11,
           "usable": 89
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 760,
+          "unique": 208,
+          "cdn": 30,
+          "tested": 24,
+          "working": 10,
+          "usable": 74
         }
       ],
       "failStreak": 0
@@ -283,6 +373,15 @@
           "tested": 24,
           "working": 3,
           "usable": 21
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 2607,
+          "unique": 226,
+          "cdn": 61,
+          "tested": 24,
+          "working": 4,
+          "usable": 28
         }
       ],
       "failStreak": 0
@@ -309,9 +408,18 @@
           "tested": 24,
           "working": 4,
           "usable": 4
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 50,
+          "unique": 47,
+          "cdn": 14,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashmeta.txt": {
       "repo": "Barabama/FreeNodes",
@@ -335,6 +443,15 @@
           "tested": 24,
           "working": 12,
           "usable": 104
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 698,
+          "unique": 218,
+          "cdn": 19,
+          "tested": 24,
+          "working": 12,
+          "usable": 100
         }
       ],
       "failStreak": 0
@@ -361,6 +478,15 @@
           "tested": 24,
           "working": 15,
           "usable": 124
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 310,
+          "unique": 198,
+          "cdn": 47,
+          "tested": 24,
+          "working": 3,
+          "usable": 19
         }
       ],
       "failStreak": 0
@@ -387,6 +513,15 @@
           "tested": 24,
           "working": 16,
           "usable": 137
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 2373,
+          "unique": 217,
+          "cdn": 35,
+          "tested": 24,
+          "working": 16,
+          "usable": 121
         }
       ],
       "failStreak": 0
@@ -413,9 +548,18 @@
           "tested": 24,
           "working": 2,
           "usable": 2
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 31,
+          "unique": 28,
+          "cdn": 2,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt": {
       "repo": "snakem982/proxypool",
@@ -434,6 +578,15 @@
           "tested": 24,
           "working": 6,
           "usable": 12
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 61,
+          "unique": 49,
+          "cdn": 4,
+          "tested": 24,
+          "working": 16,
+          "usable": 30
         }
       ],
       "failStreak": 0
@@ -455,6 +608,15 @@
           "tested": 24,
           "working": 15,
           "usable": 30
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 61,
+          "unique": 49,
+          "cdn": 4,
+          "tested": 24,
+          "working": 17,
+          "usable": 32
         }
       ],
       "failStreak": 0
@@ -476,6 +638,15 @@
           "tested": 24,
           "working": 3,
           "usable": 23
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 9074,
+          "unique": 222,
+          "cdn": 42,
+          "tested": 24,
+          "working": 7,
+          "usable": 53
         }
       ],
       "failStreak": 0
@@ -497,6 +668,15 @@
           "tested": 24,
           "working": 2,
           "usable": 14
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 8675,
+          "unique": 207,
+          "cdn": 44,
+          "tested": 24,
+          "working": 1,
+          "usable": 7
         }
       ],
       "failStreak": 0
@@ -518,6 +698,15 @@
           "tested": 24,
           "working": 20,
           "usable": 187
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 626,
+          "unique": 228,
+          "cdn": 10,
+          "tested": 24,
+          "working": 20,
+          "usable": 182
         }
       ],
       "failStreak": 0
@@ -539,6 +728,15 @@
           "tested": 24,
           "working": 5,
           "usable": 35
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 4369,
+          "unique": 219,
+          "cdn": 37,
+          "tested": 24,
+          "working": 5,
+          "usable": 38
         }
       ],
       "failStreak": 0
@@ -560,6 +758,15 @@
           "tested": 24,
           "working": 18,
           "usable": 137
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 448,
+          "unique": 201,
+          "cdn": 15,
+          "tested": 24,
+          "working": 17,
+          "usable": 132
         }
       ],
       "failStreak": 0
@@ -581,32 +788,18 @@
           "tested": 24,
           "working": 4,
           "usable": 27
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 5575,
+          "unique": 206,
+          "cdn": 31,
+          "tested": 24,
+          "working": 5,
+          "usable": 36
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/warp/all_sub.txt": {
-      "repo": "MatinGhanbari/v2ray-configs",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt": {
       "repo": "MatinGhanbari/v2ray-configs",
@@ -625,9 +818,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 3038,
+          "unique": 215,
+          "cdn": 48,
+          "tested": 24,
+          "working": 2,
+          "usable": 14
         }
       ],
-      "failStreak": 1
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/all_sub.txt": {
       "repo": "MatinGhanbari/v2ray-configs",
@@ -646,9 +848,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 3038,
+          "unique": 216,
+          "cdn": 55,
+          "tested": 24,
+          "working": 1,
+          "usable": 7
         }
       ],
-      "failStreak": 1
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt": {
       "repo": "MatinGhanbari/v2ray-configs",
@@ -667,9 +878,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 166,
+          "unique": 148,
+          "cdn": 32,
+          "tested": 24,
+          "working": 1,
+          "usable": 5
         }
       ],
-      "failStreak": 1
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt": {
       "repo": "zhuhaiuk/free-nodes",
@@ -688,9 +908,18 @@
           "tested": 2,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 4,
+          "unique": 4,
+          "cdn": 0,
+          "tested": 4,
+          "working": 4,
+          "usable": 4
         }
       ],
-      "failStreak": 2
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml": {
       "repo": "zhuhaiuk/free-nodes",
@@ -709,30 +938,18 @@
           "tested": 4,
           "working": 3,
           "usable": 3
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 4,
+          "unique": 4,
+          "cdn": 0,
+          "tested": 4,
+          "working": 4,
+          "usable": 4
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_clash_config.yaml": {
-      "repo": "zhuhaiuk/free-nodes",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 1,
-          "working": 1
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 1,
-          "unique": 1,
-          "cdn": 0,
-          "tested": 1,
-          "working": 1,
-          "usable": 1
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/sub.yml": {
       "repo": "cbusifabcap/daily_free_vpn",
@@ -751,6 +968,15 @@
           "tested": 24,
           "working": 22,
           "usable": 181
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 374,
+          "unique": 224,
+          "cdn": 32,
+          "tested": 24,
+          "working": 16,
+          "usable": 128
         }
       ],
       "failStreak": 0
@@ -772,6 +998,15 @@
           "tested": 24,
           "working": 15,
           "usable": 113
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 278,
+          "unique": 214,
+          "cdn": 46,
+          "tested": 24,
+          "working": 19,
+          "usable": 133
         }
       ],
       "failStreak": 0
@@ -793,6 +1028,15 @@
           "tested": 24,
           "working": 18,
           "usable": 148
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 374,
+          "unique": 229,
+          "cdn": 32,
+          "tested": 24,
+          "working": 16,
+          "usable": 131
         }
       ],
       "failStreak": 0
@@ -814,6 +1058,15 @@
           "tested": 24,
           "working": 19,
           "usable": 146
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 374,
+          "unique": 214,
+          "cdn": 30,
+          "tested": 24,
+          "working": 22,
+          "usable": 169
         }
       ],
       "failStreak": 0
@@ -835,6 +1088,15 @@
           "tested": 24,
           "working": 23,
           "usable": 224
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 346,
+          "unique": 243,
+          "cdn": 1,
+          "tested": 24,
+          "working": 23,
+          "usable": 232
         }
       ],
       "failStreak": 0
@@ -856,6 +1118,15 @@
           "tested": 24,
           "working": 23,
           "usable": 222
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 342,
+          "unique": 241,
+          "cdn": 2,
+          "tested": 24,
+          "working": 20,
+          "usable": 199
         }
       ],
       "failStreak": 0
@@ -877,6 +1148,15 @@
           "tested": 24,
           "working": 23,
           "usable": 226
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 346,
+          "unique": 235,
+          "cdn": 2,
+          "tested": 24,
+          "working": 17,
+          "usable": 165
         }
       ],
       "failStreak": 0
@@ -898,6 +1178,15 @@
           "tested": 24,
           "working": 21,
           "usable": 33
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 63,
+          "unique": 52,
+          "cdn": 2,
+          "tested": 24,
+          "working": 20,
+          "usable": 42
         }
       ],
       "failStreak": 0
@@ -919,9 +1208,19 @@
           "tested": 18,
           "working": 15,
           "usable": 15
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "HTTP 404"
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash-provider.yaml": {
       "repo": "F0rc3Run/F0rc3Run",
@@ -940,32 +1239,18 @@
           "tested": 24,
           "working": 23,
           "usable": 224
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 342,
+          "unique": 241,
+          "cdn": 2,
+          "tested": 24,
+          "working": 21,
+          "usable": 209
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/sakha1370/OpenRay/main/small.txt": {
-      "repo": "sakha1370/OpenRay",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/ss.txt": {
       "repo": "sakha1370/OpenRay",
@@ -984,32 +1269,18 @@
           "tested": 24,
           "working": 14,
           "usable": 128
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 349,
+          "unique": 212,
+          "cdn": 0,
+          "tested": 24,
+          "working": 21,
+          "usable": 186
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/ssr.txt": {
-      "repo": "sakha1370/OpenRay",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/vless.txt": {
       "repo": "sakha1370/OpenRay",
@@ -1028,6 +1299,15 @@
           "tested": 24,
           "working": 10,
           "usable": 72
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 3309,
+          "unique": 213,
+          "cdn": 37,
+          "tested": 24,
+          "working": 6,
+          "usable": 44
         }
       ],
       "failStreak": 0
@@ -1049,6 +1329,15 @@
           "tested": 24,
           "working": 11,
           "usable": 45
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 385,
+          "unique": 143,
+          "cdn": 33,
+          "tested": 24,
+          "working": 13,
+          "usable": 60
         }
       ],
       "failStreak": 0
@@ -1070,6 +1359,15 @@
           "tested": 24,
           "working": 15,
           "usable": 71
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 335,
+          "unique": 114,
+          "cdn": 15,
+          "tested": 24,
+          "working": 1,
+          "usable": 4
         }
       ],
       "failStreak": 0
@@ -1091,6 +1389,15 @@
           "tested": 24,
           "working": 5,
           "usable": 32
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 275,
+          "unique": 188,
+          "cdn": 45,
+          "tested": 24,
+          "working": 5,
+          "usable": 30
         }
       ],
       "failStreak": 0
@@ -1112,9 +1419,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 244,
+          "unique": 179,
+          "cdn": 40,
+          "tested": 24,
+          "working": 5,
+          "usable": 29
         }
       ],
-      "failStreak": 1
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/vmess": {
       "repo": "iboxz/free-v2ray-collector",
@@ -1131,6 +1447,15 @@
           "unique": 23,
           "cdn": 6,
           "tested": 17,
+          "working": 4,
+          "usable": 4
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 21,
+          "unique": 17,
+          "cdn": 2,
+          "tested": 15,
           "working": 4,
           "usable": 4
         }
@@ -1154,9 +1479,18 @@
           "tested": 7,
           "working": 4,
           "usable": 4
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 10,
+          "unique": 9,
+          "cdn": 4,
+          "tested": 5,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/mix.txt": {
       "repo": "iboxz/free-v2ray-collector",
@@ -1175,6 +1509,15 @@
           "tested": 24,
           "working": 5,
           "usable": 31
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 275,
+          "unique": 185,
+          "cdn": 43,
+          "tested": 24,
+          "working": 3,
+          "usable": 18
         }
       ],
       "failStreak": 0
@@ -1196,32 +1539,18 @@
           "tested": 24,
           "working": 3,
           "usable": 18
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 244,
+          "unique": 180,
+          "cdn": 42,
+          "tested": 24,
+          "working": 5,
+          "usable": 29
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/HakurouKen/free-node/main/prettier.config.cjs": {
-      "repo": "HakurouKen/free-node",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/sub/ss.txt": {
       "repo": "hamedcode/port-based-v2ray-configs",
@@ -1240,6 +1569,15 @@
           "tested": 24,
           "working": 17,
           "usable": 157
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 439,
+          "unique": 226,
+          "cdn": 1,
+          "tested": 24,
+          "working": 18,
+          "usable": 169
         }
       ],
       "failStreak": 0
@@ -1261,6 +1599,15 @@
           "tested": 24,
           "working": 8,
           "usable": 46
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 2556,
+          "unique": 213,
+          "cdn": 69,
+          "tested": 24,
+          "working": 7,
+          "usable": 42
         }
       ],
       "failStreak": 0
@@ -1282,6 +1629,15 @@
           "tested": 24,
           "working": 6,
           "usable": 27
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1286,
+          "unique": 232,
+          "cdn": 108,
+          "tested": 24,
+          "working": 6,
+          "usable": 31
         }
       ],
       "failStreak": 0
@@ -1303,6 +1659,15 @@
           "tested": 24,
           "working": 13,
           "usable": 42
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 97,
+          "unique": 96,
+          "cdn": 24,
+          "tested": 24,
+          "working": 9,
+          "usable": 27
         }
       ],
       "failStreak": 0
@@ -1324,32 +1689,18 @@
           "tested": 24,
           "working": 6,
           "usable": 33
-        }
-      ],
-      "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/hamedcode/port-based-v2ray-configs/main/liveness/__pycache__/clash_builder.cpython-310.pyc": {
-      "repo": "hamedcode/port-based-v2ray-configs",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
         },
         {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 515,
+          "unique": 182,
+          "cdn": 70,
+          "tested": 24,
           "working": 0,
-          "usable": 0,
-          "error": "no nodes"
+          "usable": 0
         }
       ],
-      "failStreak": 2
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/ss.txt": {
       "repo": "MahanKenway/Freedom-V2Ray",
@@ -1368,6 +1719,15 @@
           "tested": 24,
           "working": 22,
           "usable": 182
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 207,
+          "unique": 188,
+          "cdn": 1,
+          "tested": 24,
+          "working": 18,
+          "usable": 140
         }
       ],
       "failStreak": 0
@@ -1389,6 +1749,15 @@
           "tested": 24,
           "working": 6,
           "usable": 34
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1653,
+          "unique": 233,
+          "cdn": 105,
+          "tested": 24,
+          "working": 7,
+          "usable": 37
         }
       ],
       "failStreak": 0
@@ -1410,6 +1779,15 @@
           "tested": 24,
           "working": 9,
           "usable": 30
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 147,
+          "unique": 120,
+          "cdn": 41,
+          "tested": 24,
+          "working": 12,
+          "usable": 40
         }
       ],
       "failStreak": 0
@@ -1431,9 +1809,18 @@
           "tested": 24,
           "working": 2,
           "usable": 9
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1019,
+          "unique": 223,
+          "cdn": 126,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/ss_sub.txt": {
       "repo": "MahanKenway/Freedom-V2Ray",
@@ -1452,6 +1839,15 @@
           "tested": 24,
           "working": 20,
           "usable": 166
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 207,
+          "unique": 188,
+          "cdn": 1,
+          "tested": 24,
+          "working": 18,
+          "usable": 140
         }
       ],
       "failStreak": 0
@@ -1473,32 +1869,18 @@
           "tested": 24,
           "working": 2,
           "usable": 11
-        }
-      ],
-      "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/Romaxa55/MegaV_Public/main/update-config.json": {
-      "repo": "Romaxa55/MegaV_Public",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
         },
         {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 280,
+          "unique": 201,
+          "cdn": 73,
+          "tested": 24,
           "working": 0,
-          "usable": 0,
-          "error": "no nodes"
+          "usable": 0
         }
       ],
-      "failStreak": 2
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt": {
       "repo": "MohammadBahemmat/V2ray-Collector",
@@ -1517,6 +1899,15 @@
           "tested": 24,
           "working": 4,
           "usable": 28
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 574,
+          "unique": 226,
+          "cdn": 18,
+          "tested": 24,
+          "working": 6,
+          "usable": 52
         }
       ],
       "failStreak": 0
@@ -1538,55 +1929,18 @@
           "tested": 24,
           "working": 15,
           "usable": 46
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 148,
+          "unique": 142,
+          "cdn": 0,
+          "tested": 24,
+          "working": 13,
+          "usable": 77
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/ssr_servers.txt": {
-      "repo": "MohammadBahemmat/V2ray-Collector",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/data/last_message_id.json": {
-      "repo": "MohammadBahemmat/V2ray-Collector",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/vless_servers.txt": {
       "repo": "MohammadBahemmat/V2ray-Collector",
@@ -1605,9 +1959,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 354,
+          "unique": 208,
+          "cdn": 23,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/vmess_servers.txt": {
       "repo": "MohammadBahemmat/V2ray-Collector",
@@ -1626,6 +1989,15 @@
           "tested": 20,
           "working": 7,
           "usable": 7
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 32,
+          "unique": 30,
+          "cdn": 6,
+          "tested": 24,
+          "working": 16,
+          "usable": 16
         }
       ],
       "failStreak": 0
@@ -1647,9 +2019,18 @@
           "tested": 18,
           "working": 2,
           "usable": 2
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 150,
+          "unique": 34,
+          "cdn": 0,
+          "tested": 24,
+          "working": 2,
+          "usable": 3
         }
       ],
-      "failStreak": 1
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt": {
       "repo": "aviamastersgh/vpn-free-russia",
@@ -1668,32 +2049,18 @@
           "tested": 24,
           "working": 3,
           "usable": 19
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 6215,
+          "unique": 203,
+          "cdn": 65,
+          "tested": 24,
+          "working": 4,
+          "usable": 23
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/configs.json": {
-      "repo": "aviamastersgh/vpn-free-russia",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt": {
       "repo": "aviamastersgh/vpn-free-russia",
@@ -1712,331 +2079,18 @@
           "tested": 24,
           "working": 9,
           "usable": 59
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 415,
+          "unique": 219,
+          "cdn": 78,
+          "tested": 24,
+          "working": 10,
+          "usable": 59
         }
       ],
       "failStreak": 0
-    },
-    "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/all.csv": {
-      "repo": "Thordata/awesome-free-proxy-list",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/all.txt": {
-      "repo": "Thordata/awesome-free-proxy-list",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/json/all.json": {
-      "repo": "Thordata/awesome-free-proxy-list",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/links/all.txt": {
-      "repo": "Thordata/awesome-free-proxy-list",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/v2ray/all.txt": {
-      "repo": "Thordata/awesome-free-proxy-list",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/Thordata/awesome-free-proxy-list/main/proxies/clash/all.yaml": {
-      "repo": "Thordata/awesome-free-proxy-list",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/input_subs/ss.txt": {
-      "repo": "asgharkapk/Sub-Config-Extractor",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/input_subs/ssd.txt": {
-      "repo": "asgharkapk/Sub-Config-Extractor",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/input_subs/ssr.txt": {
-      "repo": "asgharkapk/Sub-Config-Extractor",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/input_subs/clash.txt": {
-      "repo": "asgharkapk/Sub-Config-Extractor",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/input_subs/mixed.txt": {
-      "repo": "asgharkapk/Sub-Config-Extractor",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/input_subs/sssub.txt": {
-      "repo": "asgharkapk/Sub-Config-Extractor",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/all.txt": {
-      "repo": "morpheusadam/v2ray-config",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
-    },
-    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/proxies/all.txt": {
-      "repo": "morpheusadam/v2ray-config",
-      "firstSeen": "2026-11-22T07:02:23.454598Z",
-      "runs": [
-        {
-          "date": "2026-11-22T07:02:23.454598Z",
-          "nodes": 0,
-          "working": 0,
-          "error": "no nodes"
-        },
-        {
-          "date": "2026-11-22T07:47:21.085059Z",
-          "nodes": 0,
-          "unique": 0,
-          "cdn": 0,
-          "tested": 0,
-          "working": 0,
-          "usable": 0,
-          "error": "no nodes"
-        }
-      ],
-      "failStreak": 2
     },
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/vmess.txt": {
       "repo": "morpheusadam/v2ray-config",
@@ -2055,6 +2109,15 @@
           "tested": 24,
           "working": 1,
           "usable": 7
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 9080,
+          "unique": 190,
+          "cdn": 49,
+          "tested": 24,
+          "working": 1,
+          "usable": 6
         }
       ],
       "failStreak": 0
@@ -2076,9 +2139,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 9984,
+          "unique": 215,
+          "cdn": 50,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/best-base64.txt": {
       "repo": "morpheusadam/v2ray-config",
@@ -2097,9 +2169,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1593,
+          "unique": 245,
+          "cdn": 149,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran-base64.txt": {
       "repo": "morpheusadam/v2ray-config",
@@ -2118,9 +2199,18 @@
           "tested": 24,
           "working": 4,
           "usable": 40
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 2684,
+          "unique": 235,
+          "cdn": 0,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt": {
       "repo": "barry-far/V2ray-Config",
@@ -2134,6 +2224,15 @@
           "tested": 24,
           "working": 14,
           "usable": 64
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 111,
+          "unique": 104,
+          "cdn": 0,
+          "tested": 24,
+          "working": 12,
+          "usable": 52
         }
       ],
       "failStreak": 0
@@ -2150,6 +2249,15 @@
           "tested": 24,
           "working": 6,
           "usable": 35
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 167,
+          "unique": 119,
+          "cdn": 22,
+          "tested": 24,
+          "working": 9,
+          "usable": 36
         }
       ],
       "failStreak": 0
@@ -2163,6 +2271,15 @@
           "nodes": 284,
           "unique": 187,
           "cdn": 31,
+          "tested": 24,
+          "working": 3,
+          "usable": 20
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 313,
+          "unique": 196,
+          "cdn": 39,
           "tested": 24,
           "working": 3,
           "usable": 20
@@ -2182,6 +2299,15 @@
           "tested": 24,
           "working": 1,
           "usable": 7
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 301,
+          "unique": 194,
+          "cdn": 32,
+          "tested": 24,
+          "working": 3,
+          "usable": 20
         }
       ],
       "failStreak": 0
@@ -2198,6 +2324,15 @@
           "tested": 24,
           "working": 5,
           "usable": 20
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 323,
+          "unique": 164,
+          "cdn": 49,
+          "tested": 24,
+          "working": 5,
+          "usable": 24
         }
       ],
       "failStreak": 0
@@ -2214,6 +2349,15 @@
           "tested": 24,
           "working": 2,
           "usable": 13
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 264,
+          "unique": 145,
+          "cdn": 30,
+          "tested": 24,
+          "working": 3,
+          "usable": 14
         }
       ],
       "failStreak": 0
@@ -2231,9 +2375,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt": {
       "repo": "roosterkid/openproxylist",
@@ -2247,6 +2401,15 @@
           "tested": 24,
           "working": 16,
           "usable": 35
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 39,
+          "unique": 37,
+          "cdn": 5,
+          "tested": 24,
+          "working": 17,
+          "usable": 23
         }
       ],
       "failStreak": 0
@@ -2263,6 +2426,15 @@
           "tested": 24,
           "working": 18,
           "usable": 40
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 39,
+          "unique": 37,
+          "cdn": 5,
+          "tested": 24,
+          "working": 19,
+          "usable": 25
         }
       ],
       "failStreak": 0
@@ -2280,9 +2452,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/sources/ss.txt": {
       "repo": "gfpcom/free-proxy-list",
@@ -2297,9 +2479,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/sources/ssr.txt": {
       "repo": "gfpcom/free-proxy-list",
@@ -2314,9 +2506,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/sources/vless.txt": {
       "repo": "gfpcom/free-proxy-list",
@@ -2331,9 +2533,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/sources/vmess.txt": {
       "repo": "gfpcom/free-proxy-list",
@@ -2348,9 +2560,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/gfpcom/free-proxy-list/main/sources/trojan.txt": {
       "repo": "gfpcom/free-proxy-list",
@@ -2365,9 +2587,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/ssr.txt": {
       "repo": "ShatakVPN/ConfigForge-V2Ray",
@@ -2382,9 +2614,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt": {
       "repo": "ShatakVPN/ConfigForge-V2Ray",
@@ -2398,6 +2640,15 @@
           "tested": 24,
           "working": 8,
           "usable": 66
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 531,
+          "unique": 226,
+          "cdn": 23,
+          "tested": 24,
+          "working": 10,
+          "usable": 85
         }
       ],
       "failStreak": 0
@@ -2415,9 +2666,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/vless.txt": {
       "repo": "ShatakVPN/ConfigForge-V2Ray",
@@ -2431,6 +2692,15 @@
           "tested": 24,
           "working": 7,
           "usable": 40
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 267,
+          "unique": 215,
+          "cdn": 32,
+          "tested": 24,
+          "working": 9,
+          "usable": 69
         }
       ],
       "failStreak": 0
@@ -2448,9 +2718,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/cz/all.txt": {
       "repo": "ShatakVPN/ConfigForge-V2Ray",
@@ -2464,9 +2744,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 504,
+          "unique": 188,
+          "cdn": 39,
+          "tested": 24,
+          "working": 1,
+          "usable": 6
         }
       ],
-      "failStreak": 1
+      "failStreak": 0
     },
     "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/data/sub.txt": {
       "repo": "Delta-Kronecker/V2ray-Config",
@@ -2481,9 +2770,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "HTTP 404"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/clash.yaml": {
       "repo": "Delta-Kronecker/V2ray-Config",
@@ -2497,9 +2796,19 @@
           "tested": 24,
           "working": 12,
           "usable": 91
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "HTTP 404"
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/patt/all.txt": {
       "repo": "Delta-Kronecker/V2ray-Config",
@@ -2513,9 +2822,19 @@
           "tested": 24,
           "working": 4,
           "usable": 16
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "HTTP 404"
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/all_configs.txt": {
       "repo": "Delta-Kronecker/V2ray-Config",
@@ -2529,9 +2848,19 @@
           "tested": 24,
           "working": 8,
           "usable": 56
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "HTTP 404"
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/config/protocols/ss.txt": {
       "repo": "Delta-Kronecker/V2ray-Config",
@@ -2545,9 +2874,19 @@
           "tested": 24,
           "working": 21,
           "usable": 185
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "HTTP 404"
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/Delta-Kronecker/V2ray-Config/main/templates/clash_base.yaml": {
       "repo": "Delta-Kronecker/V2ray-Config",
@@ -2562,9 +2901,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "HTTP 404"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/ss": {
       "repo": "MhdiTaheri/V2rayCollector",
@@ -2578,6 +2927,15 @@
           "tested": 24,
           "working": 16,
           "usable": 119
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 117,
+          "unique": 108,
+          "cdn": 0,
+          "tested": 24,
+          "working": 11,
+          "usable": 50
         }
       ],
       "failStreak": 0
@@ -2594,6 +2952,15 @@
           "tested": 24,
           "working": 4,
           "usable": 34
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 671,
+          "unique": 211,
+          "cdn": 38,
+          "tested": 24,
+          "working": 2,
+          "usable": 14
         }
       ],
       "failStreak": 0
@@ -2610,9 +2977,18 @@
           "tested": 24,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 438,
+          "unique": 211,
+          "cdn": 38,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/vmess": {
       "repo": "MhdiTaheri/V2rayCollector",
@@ -2626,6 +3002,15 @@
           "tested": 24,
           "working": 10,
           "usable": 20
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 99,
+          "unique": 61,
+          "cdn": 17,
+          "tested": 24,
+          "working": 7,
+          "usable": 13
         }
       ],
       "failStreak": 0
@@ -2642,9 +3027,18 @@
           "tested": 24,
           "working": 1,
           "usable": 2
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 23,
+          "unique": 20,
+          "cdn": 7,
+          "tested": 13,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/main/sub/ssbase64": {
       "repo": "MhdiTaheri/V2rayCollector",
@@ -2658,6 +3052,15 @@
           "tested": 24,
           "working": 15,
           "usable": 111
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 117,
+          "unique": 108,
+          "cdn": 0,
+          "tested": 24,
+          "working": 11,
+          "usable": 50
         }
       ],
       "failStreak": 0
@@ -2674,6 +3077,15 @@
           "tested": 24,
           "working": 12,
           "usable": 20
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 184,
+          "unique": 44,
+          "cdn": 7,
+          "tested": 24,
+          "working": 16,
+          "usable": 25
         }
       ],
       "failStreak": 0
@@ -2690,6 +3102,15 @@
           "tested": 24,
           "working": 7,
           "usable": 50
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 258,
+          "unique": 202,
+          "cdn": 28,
+          "tested": 24,
+          "working": 6,
+          "usable": 44
         }
       ],
       "failStreak": 0
@@ -2706,6 +3127,15 @@
           "tested": 24,
           "working": 5,
           "usable": 23
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 205,
+          "unique": 155,
+          "cdn": 49,
+          "tested": 24,
+          "working": 4,
+          "usable": 18
         }
       ],
       "failStreak": 0
@@ -2722,9 +3152,18 @@
           "tested": 11,
           "working": 4,
           "usable": 4
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 13,
+          "unique": 12,
+          "cdn": 1,
+          "tested": 11,
+          "working": 2,
+          "usable": 2
         }
       ],
-      "failStreak": 0
+      "failStreak": 1
     },
     "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/trojan.txt": {
       "repo": "V2RayRoot/V2RayConfig",
@@ -2738,9 +3177,18 @@
           "tested": 10,
           "working": 0,
           "usable": 0
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 26,
+          "unique": 23,
+          "cdn": 12,
+          "tested": 11,
+          "working": 0,
+          "usable": 0
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/proxies.txt": {
       "repo": "V2RayRoot/V2RayConfig",
@@ -2755,9 +3203,19 @@
           "working": 0,
           "usable": 0,
           "error": "no nodes"
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
         }
       ],
-      "failStreak": 1
+      "failStreak": 2
     },
     "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/main/Config/shadowsocks.txt": {
       "repo": "V2RayRoot/V2RayConfig",
@@ -2771,9 +3229,295 @@
           "tested": 11,
           "working": 6,
           "usable": 6
+        },
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 15,
+          "unique": 11,
+          "cdn": 0,
+          "tested": 11,
+          "working": 6,
+          "usable": 6
         }
       ],
       "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clashsub.txt": {
+      "repo": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
+        }
+      ],
+      "failStreak": 1
+    },
+    "https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/v2raysub.txt": {
+      "repo": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
+        }
+      ],
+      "failStreak": 1
+    },
+    "https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clash.config.template.yaml": {
+      "repo": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
+        }
+      ],
+      "failStreak": 1
+    },
+    "https://raw.githubusercontent.com/Barabama/FreeNodes/main/config.yaml": {
+      "repo": "Barabama/FreeNodes",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
+        }
+      ],
+      "failStreak": 1
+    },
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml": {
+      "repo": "Au1rxx/free-vpn-subscriptions",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1171,
+          "unique": 199,
+          "cdn": 4,
+          "tested": 24,
+          "working": 18,
+          "usable": 146
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt": {
+      "repo": "Au1rxx/free-vpn-subscriptions",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1265,
+          "unique": 187,
+          "cdn": 5,
+          "tested": 24,
+          "working": 22,
+          "usable": 167
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/stable/clash-0005.yaml": {
+      "repo": "Au1rxx/free-vpn-subscriptions",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 495,
+          "unique": 191,
+          "cdn": 7,
+          "tested": 24,
+          "working": 18,
+          "usable": 138
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/stable/clash-0001.yaml": {
+      "repo": "Au1rxx/free-vpn-subscriptions",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 714,
+          "unique": 160,
+          "cdn": 16,
+          "tested": 24,
+          "working": 21,
+          "usable": 126
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/stable/clash-0002.yaml": {
+      "repo": "Au1rxx/free-vpn-subscriptions",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 346,
+          "unique": 168,
+          "cdn": 26,
+          "tested": 24,
+          "working": 18,
+          "usable": 107
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/stable/clash-0003.yaml": {
+      "repo": "Au1rxx/free-vpn-subscriptions",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 892,
+          "unique": 198,
+          "cdn": 22,
+          "tested": 24,
+          "working": 21,
+          "usable": 154
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/mermeroo/V2RAY-CLASH-BASE64-Subscription.Links/main/SUB%20LINKS": {
+      "repo": "mermeroo/V2RAY-CLASH-BASE64-Subscription.Links",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 0,
+          "unique": 0,
+          "cdn": 0,
+          "tested": 0,
+          "working": 0,
+          "usable": 0,
+          "error": "no nodes"
+        }
+      ],
+      "failStreak": 1
+    },
+    "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt": {
+      "repo": "zhuhaiuk/free-nodes",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1,
+          "unique": 1,
+          "cdn": 0,
+          "tested": 1,
+          "working": 1,
+          "usable": 1
+        }
+      ],
+      "failStreak": 1
+    },
+    "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vless.txt": {
+      "repo": "F0rc3Run/F0rc3Run",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 7,
+          "unique": 7,
+          "cdn": 0,
+          "tested": 7,
+          "working": 6,
+          "usable": 6
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/mheidari98/.proxy/main/ss": {
+      "repo": "mheidari98/.proxy",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 751,
+          "unique": 216,
+          "cdn": 2,
+          "tested": 24,
+          "working": 15,
+          "usable": 134
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/mheidari98/.proxy/main/vless": {
+      "repo": "mheidari98/.proxy",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 7340,
+          "unique": 230,
+          "cdn": 66,
+          "tested": 24,
+          "working": 2,
+          "usable": 14
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/mheidari98/.proxy/main/vmess": {
+      "repo": "mheidari98/.proxy",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 3125,
+          "unique": 216,
+          "cdn": 94,
+          "tested": 24,
+          "working": 5,
+          "usable": 25
+        }
+      ],
+      "failStreak": 0
+    },
+    "https://raw.githubusercontent.com/mheidari98/.proxy/main/trojan": {
+      "repo": "mheidari98/.proxy",
+      "firstSeen": "2026-11-30T13:52:50.798234Z",
+      "runs": [
+        {
+          "date": "2026-11-30T13:52:50.798234Z",
+          "nodes": 1240,
+          "unique": 193,
+          "cdn": 89,
+          "tested": 24,
+          "working": 0,
+          "usable": 0
+        }
+      ],
+      "failStreak": 1
     }
   }
 }
