@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-30T13:52:50.798234Z",
+  "updated": "2026-12-07T13:40:19.939333Z",
   "subscriptions": [
     {
       "name": "proxypool.link",
       "url": "https://proxypool.link/clash/proxies?c=CN,HK,TW,JP,US,SG"
     },
     {
-      "name": "daily_free_vpn · ClashMeta.yml",
-      "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/ClashMeta.yml"
+      "name": "Free-v2ray-Configs · clash.yaml",
+      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/clash.yaml"
     },
     {
-      "name": "Free-v2ray-Configs · configs.txt",
-      "url": "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt"
+      "name": "daily_free_vpn · V2Ray.yml",
+      "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/V2Ray.yml"
     },
     {
       "name": "Freedom-V2Ray · ss_sub.txt",
@@ -26,12 +26,12 @@
       "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt"
     },
     {
-      "name": "OpenRay · ss.txt",
-      "url": "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/ss.txt"
+      "name": ".proxy · ss",
+      "url": "https://raw.githubusercontent.com/mheidari98/.proxy/main/ss"
     },
     {
-      "name": "FreeNodes · clashnode.txt",
-      "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/clashnode.txt"
+      "name": "free-vpn-subscriptions · clash-0003.yaml",
+      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/stable/clash-0003.yaml"
     }
   ]
 }
