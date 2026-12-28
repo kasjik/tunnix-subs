@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:45:24.573092Z",
+  "updated": "2026-12-28T11:43:08.251043Z",
   "subscriptions": [
     {
       "name": "proxypool.link",
@@ -14,20 +14,20 @@
       "url": "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/kind/ss.txt"
     },
     {
-      "name": "daily_free_vpn · V2Ray.yml",
-      "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/V2Ray.yml"
+      "name": "free-vpn-subscriptions · v2ray-base64.txt",
+      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt"
     },
     {
       "name": "free-vpn-subscriptions · clash-0005.yaml",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/stable/clash-0005.yaml"
     },
     {
-      "name": "F0rc3Run · clash.yaml",
-      "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/clash.yaml"
+      "name": "daily_free_vpn · V2Ray.yml",
+      "url": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/V2Ray.yml"
     },
     {
-      "name": "free-vpn-subscriptions · clash.yaml",
-      "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml"
+      "name": ".proxy · ss",
+      "url": "https://raw.githubusercontent.com/mheidari98/.proxy/main/ss"
     },
     {
       "name": "Free-v2ray-Configs · configs.txt",
